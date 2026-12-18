@@ -10,9 +10,38 @@ body {
     min-height: 100vh;
     background-color: #050024;
     font-family: sans-serif;
-    color: #ffffff;
+    color: #f8fafc;
 }
 
+/*BANNER*/
+.hero-banner {
+  width: 100%;
+  height: 360px;
+  overflow: hidden;
+}
+
+.hero-banner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+@media (max-width: 900px) {
+  .hero-banner {
+    height: 220px;
+  }
+}
+
+/*INDEX PAGE CONTENT*/
+.content {
+  flex: 1;
+  width: 100%;
+  padding: 2.5rem 16.67%;
+}
+
+/*HEADER*/
 .site-header {
     display: flex;
     justify-content: space-between;
@@ -46,6 +75,7 @@ body {
     font-weight: 700;
 }
 
+/*FOOTER*/
 .site-footer {
     display: flex;
     justify-content: space-between;
@@ -98,4 +128,162 @@ body {
         padding-left: 6%;
         padding-right: 6%;
     }
+}
+
+/*CV CARDS*/
+.section-heading {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 1.25rem;
+}
+
+.cv-grid {
+  display: grid;
+  gap: 1.25rem;
+  width: 100%;
+  margin-bottom: 2.5rem;
+}
+
+.cv-grid.cols-1 { 
+    grid-template-columns: minmax(0, 1fr); 
+}
+.cv-grid.cols-2 { 
+    grid-template-columns: repeat(2, minmax(0, 1fr)); 
+}
+.cv-grid.cols-3 { 
+    grid-template-columns: repeat(3, minmax(0, 1fr)); 
+}
+
+.cv-card {
+  width: 100%;
+  min-width: 0;
+  aspect-ratio: 2 / 1;
+  background-color: #131c31;
+  border: 1px solid var(--border-color);
+  border-radius: 14px;
+  padding: 1.25rem 1.4rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-cyan {
+  --border-color: #38bdf8;
+  --pill-color: #22d3ee;
+}
+
+.card-emerald {
+  --border-color: #34d399;
+  --pill-color: #6ee7b7;
+}
+
+.card-violet {
+  --border-color: #a78bfa;
+  --pill-color: #c4b5fd;
+}
+
+.card-amber {
+  --border-color: #fbbf24;
+  --pill-color: #fcd34d;
+}
+
+.card-rose {
+  --border-color: #fb7185;
+  --pill-color: #fda4af;
+}
+
+.card-indigo {
+  --border-color: #818cf8;
+  --pill-color: #a5b4fc;
+}
+
+.card-teal {
+  --border-color: #2dd4bf;
+  --pill-color: #5eead4;
+}
+
+.card-fuchsia {
+  --border-color: #e879f9;
+  --pill-color: #f0abfc;
+}
+
+.card-orange {
+  --border-color: #fb923c;
+  --pill-color: #fdba74;
+}
+
+.card-lime {
+  --border-color: #a3e635;
+  --pill-color: #bef264;
+}
+
+.cv-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px color-mix(in srgb, var(--border-color) 20%, transparent);
+}
+
+.cv-pill {
+  display: inline-block;
+  background-color: color-mix(in srgb, var(--pill-color) 16%, transparent);
+  color: var(--pill-color);
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  white-space: nowrap;
+  margin-bottom: 0.65rem;
+}
+
+.cv-title {
+  color: #ffffff;
+  font-size: 1.08rem;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-bottom: 0.25rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  width: 100%;
+}
+
+.cv-subtitle {
+  color: #94a3b8;
+  font-size: 0.88rem;
+  font-weight: 400;
+  line-height: 1.3;
+  margin-bottom: 0.85rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  width: 100%;
+}
+
+.cv-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.cv-tag {
+  background-color: #050811;
+  color: #94a3b8;
+  font-size: 0.74rem;
+  padding: 0.22rem 0.55rem;
+  border-radius: 4px;
+  line-height: 1.2;
+}
+
+@media (max-width: 900px) {
+  .content {
+    padding-left: 6%;
+    padding-right: 6%;
+  }
+
+  .cv-grid.cols-2, .cv-grid.cols-3 {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }
