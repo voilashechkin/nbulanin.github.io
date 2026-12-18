@@ -1,5 +1,47 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
 body {
-  background-color: #050024;
-  font-family: sans-serif;
-  color: #ffffff
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: #050024;
+    font-family: sans-serif;
+    color: #ffffff;
+}
+
+.site_header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.2rem 2rem;
+    background-color: linear-gradient(90deg, #0f172a, #1e293b);
+}
+
+.brand_name {
+    color: #ffffff;
+    font-size: 1.15rem;
+    font-weight:700;
+    text-decoration: none;
+}
+
+.nav_links a {
+    color: #94a3b8; /*неактивная ссылка*/
+    font-weight: 400;
+    text-decoration: none;
+    margin-left: 1.75rem;
+    transition: color 0.2s ease, font-weight 0.2s ease;
+    display: inline-block;
+}
+
+.nav-links a:hover {
+    color: #e2e8f0; /*ссылка светлеет при наведении*/
+}
+
+.nav-links a.active {
+    color: #ffffff; /*активная ссылка*/
+    font-weight: 700;
 }
