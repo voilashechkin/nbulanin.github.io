@@ -13,23 +13,23 @@ body {
     color: #ffffff;
 }
 
-.site_header {
+.site-header {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 1.2rem 2rem;
-    background-color: linear-gradient(90deg, #0f172a, #1e293b);
+    padding: 1.2rem 16.67%;
+    background: linear-gradient(90deg, #0f172a, #395584);
 }
 
-.brand_name {
+.brand-name {
     color: #ffffff;
     font-size: 1.15rem;
     font-weight:700;
     text-decoration: none;
 }
 
-.nav_links a {
-    color: #94a3b8; /*неактивная ссылка*/
+.nav-links a {
+    color: #94a3b8;
     font-weight: 400;
     text-decoration: none;
     margin-left: 1.75rem;
@@ -38,10 +38,64 @@ body {
 }
 
 .nav-links a:hover {
-    color: #e2e8f0; /*ссылка светлеет при наведении*/
+    color: #e2e8f0;
 }
 
 .nav-links a.active {
-    color: #ffffff; /*активная ссылка*/
+    color: #ffffff;
     font-weight: 700;
+}
+
+.site-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 16.67%;
+    background: linear-gradient(90deg, #0f172a, #1e293b);
+    color: #94a3b8;
+}
+
+.footer-left {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.footer-name {
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 1.1rem;
+}
+
+.footer-location {
+    font-size: 0.9rem;
+    color: #94a3b8;
+    font-size: 0.7rem;
+}
+
+.footer-right {
+    display: flex;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.footer-right a {
+    color: #cbd5e1;
+    text-decoration: none;
+    font-size: 0.95rem;
+    transition: color 0.2s ease;
+}
+
+.footer-right a:hover {
+    color: #ffffff;
+}
+
+@media (max-width: 640px) {
+    .site-footer {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+        padding-left: 6%;
+        padding-right: 6%;
+    }
 }
